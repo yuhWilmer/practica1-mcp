@@ -1,0 +1,4 @@
+Usa unicamente las herramientas del servidor MCP memory.
+1) Crea un grafo de conocimiento con tres entidades de tipo "ServidorMCP": "filesystem", "playwright" y "memory", agregando a cada una una observacion que describa su funcion principal en esta practica.
+2) Crea una entidad de tipo "HostMCP" llamada "Google Antigravity" y crea relaciones de tipo "conecta_con" desde "Google Antigravity" hacia cada uno de los tres servidores.
+3) Consulta el grafo completo con read_graph y muestra un resumen de las entidades y relaciones almacenadas.
