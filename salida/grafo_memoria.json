@@ -1,0 +1,49 @@
+{
+  "entities": [
+    {
+      "name": "filesystem",
+      "entityType": "ServidorMCP",
+      "observations": [
+        "Permite leer, escribir, listar y buscar archivos restringido unicamente a la carpeta permitida de la practica (practica1-mcp)."
+      ]
+    },
+    {
+      "name": "playwright",
+      "entityType": "ServidorMCP",
+      "observations": [
+        "Controla un navegador web para abrir paginas, ejecutar JavaScript sobre el DOM, extraer tablas y tomar capturas de pantalla."
+      ]
+    },
+    {
+      "name": "memory",
+      "entityType": "ServidorMCP",
+      "observations": [
+        "Proporciona memoria persistente en forma de grafo de conocimiento con entidades, relaciones y observaciones."
+      ]
+    },
+    {
+      "name": "Google Antigravity",
+      "entityType": "HostMCP",
+      "observations": [
+        "Aplicacion host que contiene al modelo LLM, administra los clientes MCP y solicita aprobacion del usuario antes de ejecutar herramientas."
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "Google Antigravity",
+      "to": "filesystem",
+      "relationType": "conecta_con"
+    },
+    {
+      "from": "Google Antigravity",
+      "to": "playwright",
+      "relationType": "conecta_con"
+    },
+    {
+      "from": "Google Antigravity",
+      "to": "memory",
+      "relationType": "conecta_con"
+    }
+  ]
+}
